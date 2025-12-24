@@ -1,0 +1,23 @@
+# HTML5 Magazine 📖
+
+A modern, responsive digital magazine template built using semantic HTML5, CSS3, and a touch of JavaScript. This project focuses on high readability, elegant typography, and a "print-like" experience for the web.
+
+## 🚀 Features
+
+* **Semantic HTML5:** Optimized for SEO and accessibility using tags like `<article>`, `<section>`, and `<aside>`.
+* **Responsive Design:** Fully fluid layouts that look great on mobile, tablet, and desktop.
+* **CSS Grid & Flexbox:** Utilizing modern layout techniques for complex editorial grids.
+* **Typography Focused:** Carefully selected font pairings for a premium reading experience.
+* **Dark Mode Support:** Auto-switching based on user system preferences.
+
+## 🛠️ Tech Stack
+
+* **HTML5** - Structure and Content
+* **CSS3** - Custom Properties (Variables), Grid, and Animations
+* **JavaScript** - Interactive elements (e.g., sticky navigation, reading progress bar)
+
+## 📦 Installation & Usage
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/Amoswasike/html5-magazine.git](https://github.com/Amoswasike/html5-magazine.git)
